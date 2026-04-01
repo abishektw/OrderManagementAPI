@@ -1,0 +1,36 @@
+# Visual Studio / .NET Core
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+
+# Rider IDE
+.idea/
+
+# VS Code
+.vscode/
+
+# NuGet
+*.nupkg
+packages/
+*.snupkg
+*.nuspec
+
+# ASP.NET Core
+appsettings.*.json.user
+launchSettings.json
+wwwroot/lib/
+
+# Entity Framework Migrations
+Migrations/*Designer.cs
+Migrations/*.resx
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
